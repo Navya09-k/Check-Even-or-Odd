@@ -1,2 +1,5 @@
-# Check-Even-or-Odd
-This Python program checks whether a given number is even or odd using the modulus operator.
+n = int(input("Enter a number: "))
+if n % 2 == 0:
+    print("Even Number")
+else:
+    print("Odd Number")
